@@ -65,3 +65,11 @@
 * Rails generates a `git.ignore` file for you
 * Add a remote repository using the command `git remote add origin https://github.com/username/repository_name.git`
 * Then push to the remote `git push origin master`
+
+## (Optional) Use figaro to handle all ENV variables
+
+* Add the `"gem figaro"` line in your `Gemfile`
+* In CMD run `bundle install`
+* To initialize figaro in your app run `figaro install`
+* Follow the instructions [here](https://github.com/laserlemon/figaro) to add your variables
+* Apply this to the database password 
